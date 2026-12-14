@@ -1,0 +1,291 @@
+
+/* =====================================
+   CONFIGURACIÓN GENERAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #111;
+    color: #eee;
+}
+
+
+/* =====================================
+   CABECERA
+===================================== */
+
+header {
+    background-color: #171717;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 2px solid #c5a059;
+}
+
+header h1 {
+    color: #c5a059;
+    font-size: 38px;
+    letter-spacing: 5px;
+}
+
+header p {
+    margin-top: 10px;
+    color: #bbb;
+}
+
+
+/* =====================================
+   MENÚ DE NAVEGACIÓN
+===================================== */
+
+nav {
+    background-color: #202020;
+    text-align: center;
+    padding: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #c5a059;
+}
+
+
+/* =====================================
+   PORTADA
+===================================== */
+
+.portada {
+    height: 450px;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.75)),
+        url("/img/porsche.webp");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.portada-texto h2 {
+    font-size: 48px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.portada-texto p {
+    font-size: 19px;
+    margin-bottom: 30px;
+    color: #ddd;
+}
+
+
+/* =====================================
+   BOTÓN
+===================================== */
+
+.boton {
+    display: inline-block;
+    background-color: #c5a059;
+    color: #111;
+    padding: 14px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: white;
+    transform: scale(1.05);
+}
+
+
+/* =====================================
+   SECCIÓN COLECCIÓN
+===================================== */
+
+main {
+    padding: 60px 8%;
+}
+
+.titulo-seccion {
+    text-align: center;
+    font-size: 34px;
+    color: #c5a059;
+}
+
+.subtitulo {
+    text-align: center;
+    color: #aaa;
+    margin: 15px 0 40px;
+}
+
+
+/* =====================================
+   CONTENEDOR DE COCHES
+===================================== */
+
+.contenedor-coches {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+
+/* =====================================
+   TARJETAS DE COCHES
+===================================== */
+
+.coche {
+    background-color: #1d1d1d;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #333;
+    width: 100%;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.coche:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(197,160,89,0.2);
+}
+
+
+/* =====================================
+   FOTOGRAFÍAS
+===================================== */
+
+.coche img {
+    display: block;
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    object-position: center;
+}
+
+
+/* =====================================
+   CONTENIDO DE LAS TARJETAS
+===================================== */
+
+.contenido {
+    padding: 22px;
+}
+
+.contenido h3 {
+    color: #c5a059;
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.anio {
+    color: #999;
+    margin-bottom: 18px;
+}
+
+
+/* =====================================
+   CARACTERÍSTICAS
+===================================== */
+
+.contenido ul {
+    list-style: none;
+    margin-bottom: 18px;
+}
+
+.contenido li {
+    padding: 9px 0;
+    border-bottom: 1px solid #333;
+}
+
+.contenido li strong {
+    color: #c5a059;
+}
+
+
+/* =====================================
+   DESCRIPCIÓN
+===================================== */
+
+.contenido p:last-child {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+
+/* =====================================
+   DISEÑO PARA TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .contenedor-coches {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =====================================
+   DISEÑO PARA MÓVILES
+===================================== */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 14px;
+    }
+
+    .portada {
+        height: 350px;
+    }
+
+    .portada-texto h2 {
+        font-size: 30px;
+    }
+
+    .portada-texto p {
+        font-size: 16px;
+        padding: 0 15px;
+    }
+
+    .contenedor-coches {
+        grid-template-columns: 1fr;
+    }
+
+    .coche img {
+        height: 250px;
+    }
+
+    main {
+        padding: 40px 6%;
+    }
+
+}
+
